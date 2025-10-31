@@ -1,0 +1,15 @@
+# IntelliJ & Java ignores
+.idea/
+*.iml
+out/
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Demo folder (optional, if you don't want to upload generated files)
+demo_files/
